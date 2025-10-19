@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>عبود</title>
+<link href="https://fonts.googleapis.com/css2?family=Amiri&display=swap" rel="stylesheet" />
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Amiri&display=swap');
+
+  * {margin: 0; padding: 0; box-sizing: border-box;}
+
+  body {
+    font-family: 'Amiri', serif;
+    background: linear-gradient(135deg, #1a0000 0%, #3e0000 100%);
+    color: #f5e6e6;
+    line-height: 2;
+    min-height: 100vh;
+    scroll-behavior: smooth;
+  }
+
+  header {
+    position: fixed;
+    top: 0; right: 0; left: 0;
+    background: #4a0000;
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    padding: 1rem 0;
+    z-index: 1000;
+    box-shadow: 0 3px 10px #900000cc;
+  }
+
+  header a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 1.3rem;
+    padding: 0.4rem 0.9rem;
+    border-radius: 6px;
+    transition: background-color 0.3s ease;
+  }
+  header a:hover {
+    background-color: #ff4c4c;
+    color: #1a0000;
+  }
+
+  main {
+    padding: 7rem 2rem 6rem;
+    max-width: 900px;
+    margin: 0 auto;
+  }
+
+  section {
+    margin-bottom: 6rem;
+    background: #330000cc;
+    padding: 3rem;
+    border-radius: 14px;
+    box-shadow: 0 0 20px #900000cc;
+  }
+
+  h2 {
+    font-weight: 700;
+    font-size: 3rem;
+    margin-bottom: 2rem;
+    color: #ffb3b3;
+    text-align: center;
+    text-shadow: 1px 1px 5px #600000cc;
+  }
+
+  p {
+    font-size: 1.3rem;
+    margin-bottom: 1.7rem;
+    text-align: justify;
+    color: #f8eaea;
+    line-height: 2;
+  }
+
+  .quote {
+    font-weight: 700;
+    text-align: center;
+    margin: 3rem auto 0;
+    font-size: 1.6rem;
+    color: #ff9999;
+    text-shadow: 0 0 7px #ff5555;
+  }
+
+  /* Key styling as normal element, scrolls naturally */
+  #floating-key {
+    font-size: 3.5rem;
+    color: #ffd966cc;
+    text-align:center;
+    margin: 1.5rem 0;
+    cursor:pointer;
+    transition: transform 0.3s ease, filter 0.3s ease;
+  }
+  #floating-key:hover {
+    transform: scale(1.2) rotate(15deg);
+    filter: drop-shadow(0 0 10px #ffeb99);
+  }
+
+  footer {
+    text-align: center;
+    font-weight: 700;
+    font-size: 1.4rem;
+    color: #f5dede;
+    padding: 2.5rem 1rem 3rem;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <a href="#intro-poem">إلى عبود</a>
+  <a href="#qualities">ذكرياتنا</a>
+  <a href="#meeting-story">فخري بك</a>
+  <a href="#long-love-letter">مستقبلك الجميل</a>
+</header>
+
+<main>
+  <!-- Section 1 -->
+  <section id="intro-poem" tabindex="0" aria-label="مقدمة دافئة">
+    <h2>كل عام وأنت بخير يا عبود</h2>
+    <p>
+      كل عام وأنت بخير وصحة وسلامة، في هذا اليوم المميز، أود أن أعبّر عن محبتي الكبيرة لك وعن فخري الذي لا يوصف بك وبكل ما أنت عليه. لكي توضح الفكرة، أنت التجسيد الحقيقي لعبارة "ونِعم التربية"، وكل من يعرفك يدرك تمامًا أن وراءك تربية نقية وأصل طيب، ولهذا والديك فخوران بك، وأنا فخورة بك أكثر مما أستطيع أن أعبّر بالكلمات.
+    </p>
+    <p>
+      كل عام تكبر فيه يا مهندسنا، يزداد شعوري بالفخر بك أكثر. أراك تنضج بهدوء، وتبني لنفسك طريقًا مليئًا بالقيم، والنجاح، والاحترام، وكأنك في كل يوم تخلق نسخة أجمل وأقوى من نفسك. أشعر أنني أعيش هذا النضوج معك لحظة بلحظة، وأفرح كل مرة أراك فيها تتعامل مع الحياة بعقلٍ راجح وروحٍ صافية.
+    </p>
+    <p class="quote">أنت نعمة حقيقية في حياتنا، وسبب لفخرنا وسعادتنا.</p>
+  </section>
+
+  <!-- Section 2 -->
+  <section id="qualities" tabindex="0" aria-label="ذكريات الطفولة">
+    <h2>ذكرياتنا الجميلة</h2>
+    <p>
+      لكن مهما كبرت، هناك جزء في داخلي ما زال يراك ذاك الطفل الذي كنت أضحك معه بلا توقف. أشتاق لتلك الأيام التي كانت تجمعنا دون همّ ولا مسؤولية، لأيام اللعب والمنافسات الدراسية التي كنا نخوضها بحماس وكأننا في بطولة عالمية، والماما كانت الحكم بيننا، تبتسم وتفرّق بيننا بضحكة دافئة تجعل الخسارة أحلى من الفوز.
+    </p>
+    <p>
+      أشتاق لضحكاتنا في بيت خالو بتول، ولأيام العودة من المدرسة حين كنا نتغدّى سويًا ثم نجلس أمام التلفاز لساعات طويلة بجانب أديده، رحمها الله، نضحك ونتكلم وكأن العالم كله يدور حول تلك اللحظات الصغيرة. كم كانت بسيطة أيامنا، وكم كانت مليئة بالسعادة الحقيقية. تلك الأيام شكلت رابطًا بيننا لا يُنسى.
+    </p>
+    <p class="quote">ذكرياتنا هي أعظم هدية تركتها لنا الحياة.</p>
+  </section>
+
+  <!-- Section 3 -->
+  <section id="meeting-story" tabindex="0" aria-label="فخري بعبود">
+    <h2>فخري بك</h2>
+    <p>
+      أشعر بفخر لا يوصف بكل ما أنت عليه اليوم، بشخصيتك الذكية وأخلاقك النبيلة وقيمك العالية. أنت من يصنع الفارق بحكمتك وصبرك وعطاءك، وأنا أراك كل يوم تتطور وتصبح نسخة أفضل من نفسك، وتحقق أحلامك بخطوات ثابتة وواثقة.
+    </p>
+    <p>
+      أنت الأخ الذي يفخر به كل من حوله، النموذج الذي يقتدى به، والأخ الذي أتشوق كل يوم لأرى كيف سيصبح مع مرور الوقت. رؤيتك تكبر وتحقق الإنجازات تمنحني شعورًا بالفرح والفخر الذي لا حدود له. أنت التجسيد الحقيقي لعبارة "ونِعم التربية".
+    </p>
+    <p class="quote">فخري بك لا يوصف، وأتمنى لك دائمًا كل التوفيق والنجاح.</p>
+  </section>
+
+  <!-- Section 4 -->
+  <section id="long-love-letter" tabindex="0" aria-label="مستقبله الجميل">
+    <h2>مستقبلك الجميل</h2>
+    <p>
+      لا أستطيع الانتظار لرؤية المستقبل الذي ستبنيه، لرؤية زوجتك المستقبلية وأولادك، ولأكون معهم "الخالة الكول" التي تروي لهم قصصك وتعلمهم كل ما تعلمناه سويًا. أشعر بحماس كبير لمعرفة كيف ستستمر في نشر الخير والحب والابتسامة أينما ذهبت.
+    </p>
+    <p>
+      أدعو الله أن يبارك خطواتك، ويحقق لك كل ما تحلم به، وأن يرزقك الصحة والسعادة والنجاح في كل مرحلة من حياتك. أراك تحقق أعظم نسخة من نفسك، وأتمنى أن أكون دائمًا فخورة بك وملهمة لك كما كنت دائمًا الأخ والأخ الأكبر الذي نفتخر به.
+    </p>
+    <p class="quote">عيد ميلاد سعيد يا عبود، وكل عام وأنت أغلى شخص في حياتنا.</p>
+  </section>
+
+  <!-- Key as part of content -->
+  <div id="floating-key" title="اضغط للدخول إلى البوابة السرية">🔑</div>
+
+</main>
+
+<script>
+  const floatingKey = document.getElementById('floating-key');
+
+  // Navigate to password page when clicked
+  floatingKey.addEventListener('click', () => {
+    window.location.href = 'key.html';
+  });
+</script>
+
+</body>
+</html>
